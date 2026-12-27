@@ -23,7 +23,7 @@ Terraform molecule that provisions an auto-scaled web tier on AWS: an EC2 launch
 
 ```hcl
 module "web_tier" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-autoscaling-web-tier-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-autoscaling-web-tier-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
